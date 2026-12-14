@@ -77,3 +77,7 @@ black --check video_ingestion_agent/ reconstruction/ robotic_grounding/
 - GPU memory requirements vary by stage; reconstruction and RL training need the most VRAM.
 - Do not commit large assets or checkpoint files; use `docs/` links or DVC instead.
 - NVIDIA security issues must be reported via the channels in `SECURITY.md`, not public issues.
+
+## CI policy
+
+Never use GitHub Actions in this project. Do not create or commit `.github/workflows/` files, ever. If automation is needed, run it locally.
